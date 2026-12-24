@@ -1,0 +1,45 @@
+# === Hệ điều hành ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Cấu hình IDE / cá nhân (bị cấm trong quy định) ===
+.idea/
+.vscode/
+.vs/
+*.iml
+*.suo
+*.user
+.classpath
+.project
+.settings/
+
+# === Thư mục build & dependencies (bị cấm trong quy định) ===
+node_modules/
+target/
+bin/
+obj/
+build/
+dist/
+out/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# === File nhị phân lớn & file nén (bị cấm trong quy định) ===
+*.jar
+*.war
+*.ear
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.exe
+*.dll
+*.class
+
+# === Log & biến môi trường nhạy cảm ===
+*.log
+.env
+.env.local
